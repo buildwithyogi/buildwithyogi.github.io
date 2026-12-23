@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BuildWithYogi</title>
+<meta name="description" content="BuildWithYogi builds coding-agent workflows, Snowflake data tools and .NET services.">
+<meta property="og:title" content="BuildWithYogi">
+<meta property="og:description" content="Coding-agent workflows, Snowflake data tools and .NET services.">
+<meta property="og:type" content="profile">
+<meta property="og:url" content="https://buildwithyogi.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230a2540'/%3E%3Cpath d='M8 7l8 10v8M24 7l-8 10' fill='none' stroke='%238fd3ff' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--sea:#0a2540;--deep:#071b30;--sky:#8fd3ff;--pink:#ff5c8a;--soft:#c3d9ea;--line:#2b4d6e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--sea);color:#fff;font:17px/1.55 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(40px,5vw,72px) max(5vw,16px)}
+.in{max-width:1240px;margin:auto}
+a{color:inherit;text-underline-offset:4px;text-decoration-color:var(--sky)}
+a:hover{color:var(--sky)}
+a:focus-visible{outline:3px solid var(--pink);outline-offset:4px}
+h1,h2{font-weight:300;line-height:1.05;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(40px,7vw,52px)}
+h2{font-size:clamp(32px,4vw,42px);margin-bottom:32px}
+h3{font-size:21px;line-height:1.25;margin:0 0 6px;font-weight:600}
+p{margin:0;max-width:62ch}
+nav{display:flex;flex-wrap:wrap;gap:0 24px}
+nav a,.go{display:inline-flex;align-items:center;min-height:44px}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;margin-bottom:clamp(32px,5vw,56px)}
+.lead{font-size:clamp(18px,2vw,21px);color:var(--soft);margin-top:18px}
+.hero{padding-top:20px;padding-bottom:36px}
+.map{background:var(--deep)}
+.map svg{display:block;width:100%;height:auto}
+.wide{display:block}.tall{display:none!important}
+svg text{font-family:"Hanken Grotesk",system-ui,sans-serif;fill:#fff}
+.cap{color:var(--soft);font-size:15px;margin-top:16px}
+.work{background:var(--sky);color:var(--sea)}
+.work a{text-decoration-color:var(--sea)}.work a:hover{color:#000}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px clamp(24px,5vw,72px)}
+.grid small{display:block;font-size:14px;margin-top:8px;font-weight:600}
+.eras{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px}
+.eras div{border-top:3px solid var(--sky);padding-top:18px}
+.eras div:last-child{border-color:var(--pink)}
+.eras b{display:block;font-weight:300;font-size:32px;line-height:1.1;margin-bottom:12px}
+.eras p,.eras li{color:var(--soft)}
+.eras ul{padding:0;margin:14px 0 0;list-style:none}
+footer{background:var(--deep)}
+footer h2{margin-bottom:12px}
+@media(max-width:700px){.grid,.eras{grid-template-columns:minmax(0,1fr)}.wide{display:none!important}.tall{display:block!important;max-width:380px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+  <div class="top">
+    <nav aria-label="Main"><a href="#work">Projects</a><a href="#path">Background</a><a href="https://github.com/buildwithyogi">GitHub</a></nav></div>
+  <h1>BuildWithYogi</h1>
+  <p class="lead">I build workflows and tools for coding agents. I also work with Snowflake and dbt, and with C# and .NET.</p>
+</div></header>
+
+<section class="band map" aria-labelledby="m"><div class="in">
+  <h2 id="m">From rough idea to reviewed code</h2>
+  <svg class="wide" viewBox="0 0 1200 300" role="img" aria-label="Pipeline: get bearings or test the design, write the spec, split into tickets, implement, code review" id="w"></svg>
+  <svg class="tall" viewBox="0 0 360 500" role="img" aria-label="Pipeline: get bearings or test the design, write the spec, split into tickets, implement, code review" id="t"></svg>
+  <p class="cap">The route through my <a href="https://github.com/buildwithyogi/skills">engineering pipeline plugin</a> for Claude Code. You choose each step; the agent assists.</p>
+</div></section>
+
+<main>
+<section class="band work" id="work"><div class="in">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article><h3><a href="https://github.com/buildwithyogi/skills">Engineering skills</a></h3><p>Claude Code plugins covering specs, tickets, test-driven implementation and review. The set includes a software factory, where role agents take tickets through to pull requests, and a technical diagram generator.</p><small>Claude Code, Python</small></article>
+    <article><h3><a href="https://github.com/buildwithyogi/mods">Claude Code mods</a></h3><p>Mods that cut token cost by digesting large files, choosing effort levels and shrinking screenshots, with a ledger of what they saved. Adapted from work by Ben AI and claude-code-templates.</p><small>TypeScript</small></article>
+    <article><h3><a href="https://github.com/buildwithyogi/playwright-client-electron-ui">Playwright MCP desktop</a></h3><p>Browser automation driven by plain-language requests. It runs as a web app, or as an Electron desktop app with Playwright on the user’s own machine.</p><small>React, FastAPI, Electron, MCP</small></article>
+    <article><h3><a href="https://github.com/buildwithyogi/SNFAgent-CortexAI-Streamlit">Snowflake Cortex analyst chat</a></h3><p>A chat app that turns questions into SQL through Snowflake Cortex Analyst and shows the query results.</p><small>Python, Streamlit, Snowflake</small></article>
+    <article><h3><a href="https://github.com/buildwithyogi/AgenticAI">LangGraph chatbot</a></h3><p>A Streamlit chatbot built as a LangGraph graph, with a search tool and a choice of Groq or OpenAI models. In development.</p><small>Python, LangGraph</small></article>
+    <article><h3><a href="https://github.com/buildwithyogi/DotNet8.IdentityManager">.NET 8 identity API</a></h3><p>An API for registration, login, token refresh, password reset and two-factor settings, using the identity endpoints in .NET 8.</p><small>C#, ASP.NET Core</small></article>
+  </div>
+</div></section>
+
+<section class="band" id="path"><div class="in">
+  <h2>Background, as my repositories show it</h2>
+  <div class="eras">
+    <div><b>.NET and Azure</b><p>Web APIs, identity, logging and microservice study projects.</p><ul><li><a class="go" href="https://github.com/buildwithyogi/udemy-learn-aspnet-microservice">ASP.NET microservices</a></li><li><a class="go" href="https://github.com/buildwithyogi/Serilog.Demo">Serilog demo</a></li></ul></div>
+    <div><b>Snowflake and dbt</b><p>Data models, platform labs and natural-language queries.</p><ul><li><a class="go" href="https://github.com/buildwithyogi/dbt-snowflake">dbt on Snowflake</a></li><li><a class="go" href="https://github.com/buildwithyogi/SNF_PlatformTraining">Snowflake platform labs</a></li></ul></div>
+    <div><b>AI agents</b><p>Document Q&amp;A, then agent graphs, and now tooling for coding agents.</p><ul><li><a class="go" href="https://github.com/buildwithyogi/qna-multiple-pdfs">Questions across PDFs</a></li><li><a class="go" href="https://github.com/buildwithyogi/skills">Engineering skills</a></li></ul></div>
+  </div>
+</div></section>
+</main>
+
+<footer class="band"><div class="in"><h2>Get in touch</h2><p>Find me on GitHub, or open an issue on any project.</p>
+<nav aria-label="Contact"><a href="https://github.com/buildwithyogi">github.com/buildwithyogi</a></nav></div></footer>
+<script>
+{
+const S=['Write the spec','Split into tickets','Implement','Code review'];
+const C=(x,y,last)=>`<circle cx="${x}" cy="${y}" r="15" fill="${last?'#ff5c8a':'#071b30'}" stroke="${last?'#ff5c8a':'#fff'}" stroke-width="5"/>`;
+const L=(d,c)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>`;
+const T=(x,y,s,a='middle')=>`<text x="${x}" y="${y}" text-anchor="${a}" font-size="21">${s}</text>`;
+const X=[500,710,910,1120];
+w.innerHTML=L('M40 150H100C160 150 160 70 220 70H270C360 70 370 150 440 150','#8fd3ff')+L('M100 150C160 150 160 230 220 230H270C360 230 370 150 440 150','#3d7fb0')+L('M440 150H1120','#8fd3ff')
++C(40,150)+T(24,198,'Rough idea','start')+C(245,70)+T(245,38,'Get your bearings')+C(245,230)+T(245,278,'Test the design')
++S.map((s,i)=>C(X[i],150,i==3)+T(X[i],i%2?108:198,s)).join('');
+t.innerHTML=L('M100 30V50C100 85 50 85 50 125C50 165 100 165 100 200V460','#8fd3ff')+L('M100 50C100 85 150 85 150 125C150 165 100 165 100 200','#3d7fb0')
++C(100,30)+T(130,37,'Rough idea','start')+C(50,125)+C(150,125)+T(178,118,'Get your bearings,','start')+T(178,144,'or test the design','start')
++S.map((s,i)=>C(100,220+i*80,i==3)+T(130,227+i*80,s,'start')).join('');
+}
+</script>
+</body>
+</html>
